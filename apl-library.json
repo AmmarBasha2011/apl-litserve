@@ -2,7 +2,7 @@
   "name": "litserve",
   "package": "litserve",
   "version": "1.0.0",
-  "title": "مكتبة litserve — مكتبة litserve للغة APL للغة APL",
+  "title": "مكتبة litserve للغة APL",
   "description": "مكتبة litserve للغة APL. كلمات عربية للغة APL تلف حزمة litserve.",
   "entry": "litserve_funcs.py",
   "license": "PSF-2.0",
