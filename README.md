@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة litserve للغة APL
 
 مكتبة litserve للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `litserve`.
